@@ -1,0 +1,2 @@
+# vansh.bind-py
+MY MOTIVE TO CLEAR ALL SCAMMERS
